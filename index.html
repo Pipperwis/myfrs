@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyFRS</title>
+    <meta name="title" content="MyFRS Login" />
+    <meta name="author" content="myFRS" />
+    <meta name="description" content="MyFRS.com is your gateway to tools and information about your Florida Retirement System plan." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+         HEADER
+    ============================================================ -->
+    <header class="site-header">
+
+        <!-- ── MOBILE HEADER ── -->
+        <div class="mobile-header hide-for-medium">
+            <button class="hamburger-btn" id="mobileMenuToggle" aria-label="Open mobile menu" aria-expanded="false">
+                <i class="fa fa-bars"></i>
+            </button>
+            <div class="mobile-logo-bar">
+                <a href="/" title="Link to MyFRS Home">
+                    <img src="assets/images/logo.png" alt="MyFRS Home" class="site-logo" />
+                </a>
+                <a href="#" class="mobile-search-icon" aria-label="Search">
+                    <i class="fa-regular fa-magnifying-glass"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- ── MOBILE SLIDE-DOWN MENU ── -->
+        <nav class="mobile-nav hide-for-medium" id="mobileMenu" aria-hidden="true">
+            <!-- Utility Links -->
+            <ul class="mobile-utility-links">
+                <li><a href="/Resources_Forms.htm">Forms</a></li>
+                <li><a href="/Resources_Publication.htm">Publications</a></li>
+                <li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li>
+                <li><a href="/FRSProgram.htm">FRS Programs</a></li>
+                <li><a href="/Resources.htm">Resources</a></li>
+                <li><a href="/ContactUs.htm">Contact</a></li>
+            </ul>
+
+            <!-- Accordion Nav -->
+            <ul class="mobile-accordion">
+
+                <li class="accordion-item">
+                    <button class="accordion-trigger new-hire-trigger" aria-expanded="false">
+                        <span class="acc-icon">
+                            <img src="assets/images/icon-new-hire.svg" alt="" />
+                        </span>
+                        New Hires
+                        <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4>Getting Started</h4>
+                            <ul>
+                                <li><a href="/pdf/forms/OrientationBrochure.pdf" target="_blank">Orientation Brochure</a></li>
+                                <li><a href="/pdf/forms/BCS.pdf" target="_blank">Benefit Comparison Statement</a></li>
+                                <li><a href="http://choosemyfrsplan.com/nh/" target="_blank">New Hire Video</a></li>
+                                <li><a href="/MemRetirement101.htm" target="_blank">Retirement 101</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Selecting your Plan</h4>
+                            <ul>
+                                <li><a href="https://choosemyfrsplan.com/" target="_blank">ChooseMyFRSPlan.com</a></li>
+                                <li><a href="/FirstElection.htm" target="_blank">1st Election Choice Service</a></li>
+                                <li><a href="/imageserver/OnlineELE1.htm?page=OnlineEZForm" target="_blank">Online Enrollment Form</a></li>
+                                <li><a href="/Resources_Forms.htm" target="_blank">Other Enrollment Forms</a></li>
+                                <li><a href="/FRSPro_ComparePlan.htm" target="_blank">Comparing the Plans</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="/Workshop.htm#tabs-F" target="_blank">New Hire Workshop Video</a></li>
+                                <li><a href="/NHInvestingForBeginers.htm" target="_blank">Investing for Beginners</a></li>
+                                <li><a href="/fineprint.htm" target="_blank">The Fine Print</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group acc-cta">
+                            <h4>Need to Register?</h4>
+                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                            <h4>Already Registered?</h4>
+                            <a href="index.html" class="btn btn-green">Login</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button class="accordion-trigger members-trigger" aria-expanded="false">
+                        <span class="acc-icon">
+                            <img src="assets/images/icon-members.svg" alt="" />
+                        </span>
+                        Members
+                        <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4 class="plan-heading">Investment Plan</h4>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Basics</h4>
+                            <ul>
+                                <li><a href="/Workshop.htm#tabs-L" target="_blank">Investment Plan Video</a></li>
+                                <li><a href="/InvestmentFundTabs.htm" target="_blank">Investment Funds</a></li>
+                                <li><a href="/pdf/forms/frs_ip_spd.pdf" target="_blank">Summary Plan Description</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Plan Your Retirement</h4>
+                            <ul>
+                                <li><a href="/Workshop.htm" target="_blank">Plan for Your Retirement Videos</a></li>
+                                <li><a href="/AdvisorService.htm" target="_blank">Advisor Service</a></li>
+                                <li><a href="/pdf/forms/IP_Checklist.pdf" target="_blank">Retirement Checklist</a></li>
+                                <li><a href="/SecondElection.php" target="_blank">2nd Election Choice Service</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4 class="plan-heading">Pension Plan</h4>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Basics</h4>
+                            <ul>
+                                <li><a href="/Workshop.htm#tabs-D" target="_blank">Pension Plan Video</a></li>
+                                <li><a href="https://frs.fl.gov/forms/member_handbook.pdf" target="_blank">Member Handbook</a></li>
+                                <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/members/deferred_retirement_option_program_Drop" target="_blank">DROP</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group acc-cta">
+                            <h4>Need to Register?</h4>
+                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                            <h4>Already Registered?</h4>
+                            <a href="index.html" class="btn btn-green">Login</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button class="accordion-trigger retirees-trigger" aria-expanded="false">
+                        <span class="acc-icon">
+                            <img src="assets/images/icon-retirees.svg" alt="" />
+                        </span>
+                        Retirees
+                        <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4 class="plan-heading">Investment Plan</h4>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Manage Your Retirement</h4>
+                            <ul>
+                                <li><a href="/pdf/forms/IP_Checklist.pdf" target="_blank">Retirement Checklist</a></li>
+                                <li><a href="/AdvisorService.htm" target="_blank">Advisor Service</a></li>
+                                <li><a href="/FRSPro_ComparePlan_Health.htm" target="_blank">Health Insurance Subsidy</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4 class="plan-heading">Pension Plan</h4>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Manage Your Retirement</h4>
+                            <ul>
+                                <li><a href="https://frs.fl.gov/forms/ready_set_retire.pdf" target="_blank">Ready.Set.Retire</a></li>
+                                <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/members/deferred_retirement_option_program_Drop" target="_blank">DROP</a></li>
+                                <li><a href="/FRSPro_ComparePlan_Health.htm" target="_blank">Health Insurance Subsidy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button class="accordion-trigger employers-trigger" aria-expanded="false">
+                        <span class="acc-icon">
+                            <img src="assets/images/icon-employers.svg" alt="" />
+                        </span>
+                        Employers
+                        <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4>Reference Materials</h4>
+                            <ul>
+                                <li><a href="/Employer_Handbook.htm" target="_blank">Employer Handbooks</a></li>
+                                <li><a href="/pdf/forms/NewHireRoadMap.pdf" target="_blank">New Hire Roadmap</a></li>
+                                <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/employers/contribution_rates" target="_blank">Contribution Rates</a></li>
+                                <li><a href="/FRSPro_ComparePlan_Reemp.htm">Reemployment</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Tools &amp; Services</h4>
+                            <ul>
+                                <li><a href="https://www.frs.fl.gov/#/login" target="_blank">FRS Online for Employer Services</a></li>
+                                <li><a href="/OrderMaterials.htm" target="_blank">Order Materials</a></li>
+                            </ul>
+                        </div>
+                        <div class="acc-group">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="/EmployerForms.htm">Employer Forms</a></li>
+                                <li><a href="/Employer_Workshops.htm">Employer Workshops</a></li>
+                                <li><a href="/Employer_Newsletter.htm">Employer Newsletters</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+            </ul>
+        </nav>
+        <!-- ── END MOBILE NAV ── -->
+
+
+        <!-- ── DESKTOP UTILITY NAV ── -->
+        <div class="utility-nav show-for-medium">
+            <div class="container">
+                <div class="utility-nav-inner">
+                    <div class="utility-logo">
+                        <a href="/" title="Link to MyFRS Home">
+                            <img src="assets/images/logo.png" alt="MyFRS Home" class="site-logo" />
+                        </a>
+                    </div>
+                    <nav class="utility-links" aria-label="Utility navigation">
+                        <ul>
+                            <li><a href="/Resources_Forms.htm">Forms</a></li>
+                            <li><a href="/Resources_Publication.htm">Publications</a></li>
+                            <li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li>
+                            <li><a href="/FRSProgram.htm">FRS Programs</a></li>
+                            <li><a href="/Resources.htm">Resources</a></li>
+                            <li><a href="/ContactUs.htm">Contact</a></li>
+                            <li class="header-auth" id="headerContainer">
+                                <a href="index.html" class="btn btn-green-outline signIn">Login / Register</a>
+                            </li>
+                            <li class="search-item">
+                                <a href="/search.htm" class="search-link">
+                                    <i class="fa-regular fa-magnifying-glass"></i>
+                                    Search
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── DESKTOP MEGA NAV ── -->
+        <nav class="mega-nav show-for-medium" aria-label="Main navigation">
+            <div class="container">
+                <div class="mega-nav-inner">
+
+                    <!-- "I would like to" select -->
+                    <div class="how-can-we-help">
+                        <h3>
+                            How can we help?
+                            <span class="green-arrow">
+                                <img src="assets/images/icon-green-arrow-right.svg" alt="" />
+                            </span>
+                        </h3>
+                        <select id="i-would-like-to" name="i-would-like-to" aria-label="I Would Like To Do One of the Following">
+                            <option value="" disabled selected>I would like to...</option>
+                            <option value="/sign-in.htm">Log In</option>
+                            <option value="/register.htm">Register</option>
+                            <option value="/AdvisorService.htm">Speak with an Advisor</option>
+                            <option value="/InvestmentFundTabs.htm">View Investment Funds</option>
+                            <option value="/Workshop.htm">Watch a Workshop Video</option>
+                            <option value="/ContactUs.htm">Contact MyFRS</option>
+                            <option value="/Resources_Forms.htm">Find a Form</option>
+                            <option value="/ForgotPassword.htm">Recover my Login</option>
+                        </select>
+                    </div>
+
+                    <!-- Primary nav items with dropdowns -->
+                    <ul class="mega-nav-list">
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link new-hire-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon">
+                                    <img src="assets/images/icon-new-hire.svg" alt="" />
+                                </span>
+                                New Hires
+                                <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" id="newhire" role="region" aria-label="New Hires submenu">
+                                <div class="container">
+                                    <div class="dropdown-grid">
+                                        <div class="dropdown-col">
+                                            <h4>Getting Started</h4>
+                                            <ul>
+                                                <li><a href="/pdf/forms/OrientationBrochure.pdf">Orientation Brochure</a></li>
+                                                <li><a href="/pdf/forms/BCS.pdf">Benefit Comparison Statement</a></li>
+                                                <li><a href="http://choosemyfrsplan.com/nh/" target="_blank">New Hire Video</a></li>
+                                                <li><a href="/MemRetirement101.htm">Retirement 101</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="dropdown-col">
+                                            <h4>Selecting your Plan</h4>
+                                            <ul>
+                                                <li><a href="https://choosemyfrsplan.com/" target="_blank">ChooseMyFRSPlan.com</a></li>
+                                                <li><a href="/FirstElection.htm">1st Election Choice Service</a></li>
+                                                <li><a href="/imageserver/OnlineELE1.htm?page=OnlineEZForm">Online Enrollment Form</a></li>
+                                                <li><a href="/Resources_Forms.htm">Other Enrollment Forms</a></li>
+                                                <li><a href="/FRSPro_ComparePlan.htm">Comparing the Plans</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="dropdown-col">
+                                            <h4>Resources</h4>
+                                            <ul>
+                                                <li><a href="/Workshop.htm#tabs-F">New Hire Workshop Video</a></li>
+                                                <li><a href="/NHInvestingForBeginers.htm">Investing for Beginners</a></li>
+                                                <li><a href="/fineprint.htm">The Fine Print</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="dropdown-col dropdown-sidebar">
+                                            <h4>Need to Register?</h4>
+                                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                                            <h4>Already Registered?</h4>
+                                            <a href="index.html" class="btn btn-green">Login</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link members-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon">
+                                    <img src="assets/images/icon-members.svg" alt="" />
+                                </span>
+                                Members
+                                <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" id="members" role="region" aria-label="Members submenu">
+                                <div class="container">
+                                    <div class="dropdown-grid">
+                                        <div class="dropdown-col col-wide">
+                                            <div class="plan-block plan-block--bordered">
+                                                <h3>Investment Plan</h3>
+                                                <div class="plan-cols">
+                                                    <div>
+                                                        <h4>Basics</h4>
+                                                        <ul>
+                                                            <li><a href="/Workshop.htm#tabs-L">Investment Plan Video</a></li>
+                                                            <li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li>
+                                                            <li><a href="/pdf/forms/frs_ip_spd.pdf">Summary Plan Description</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div>
+                                                        <h4>Plan Your Retirement</h4>
+                                                        <ul>
+                                                            <li><a href="/Workshop.htm">Plan for Your Retirement Videos</a></li>
+                                                            <li><a href="/AdvisorService.htm">Advisor Service</a></li>
+                                                            <li><a href="/pdf/forms/IP_Checklist.pdf">Retirement Checklist</a></li>
+                                                            <li><a href="/SecondElection.htm">2nd Election Choice Service</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div>
+                                                        <h4>Tools &amp; Resources</h4>
+                                                        <ul>
+                                                            <li><a href="/MemInvestmentPlan.htm">Investment Plan Newsletters</a></li>
+                                                            <li><a href="/Workshop.htm">Workshops</a></li>
+                                                            <li><a href="/NHInvestingForBeginers.htm">Investing for Beginners</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="plan-block">
+                                                <h3>Pension Plan</h3>
+                                                <div class="plan-cols">
+                                                    <div>
+                                                        <h4>Basics</h4>
+                                                        <ul>
+                                                            <li><a href="/Workshop.htm#tabs-D">Pension Plan Video</a></li>
+                                                            <li><a href="https://frs.fl.gov/forms/member_handbook.pdf" target="_blank">Member Handbook</a></li>
+                                                            <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/members/deferred_retirement_option_program_Drop" target="_blank">DROP</a></li>
+                                                            <li><a href="https://frs.fl.gov/forms/beneficiary_brochure.pdf" target="_blank">Beneficiary Brochure</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div>
+                                                        <h4>Plan Your Retirement</h4>
+                                                        <ul>
+                                                            <li><a href="https://frs.fl.gov/forms/ready_set_retire.pdf" target="_blank">Ready.Set.Retire</a></li>
+                                                            <li><a href="/Workshop.htm">Plan for Your Retirement Videos</a></li>
+                                                            <li><a href="/AdvisorService.htm">Advisor Service</a></li>
+                                                            <li><a href="/pdf/forms/PP_Checklist.pdf">Retirement Checklist</a></li>
+                                                        </ul>
+                                                    </div>
+                                                    <div>
+                                                        <h4>Tools &amp; Resources</h4>
+                                                        <ul>
+                                                            <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/publications/retirement_newsletters" target="_blank">Pension Plan Bulletins</a></li>
+                                                            <li><a href="/Workshop.htm">Workshops</a></li>
+                                                            <li><a href="https://frs.fl.gov/" target="_blank">FRS Online</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-col dropdown-sidebar">
+                                            <h4>Need to Register?</h4>
+                                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                                            <h4>Already Registered?</h4>
+                                            <a href="index.html" class="btn btn-green">Login</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link retirees-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon">
+                                    <img src="assets/images/icon-retirees.svg" alt="" />
+                                </span>
+                                Retirees
+                                <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" id="retirees" role="region" aria-label="Retirees submenu">
+                                <div class="container">
+                                    <div class="plan-block plan-block--bordered">
+                                        <h3>Investment Plan</h3>
+                                        <div class="plan-cols">
+                                            <div>
+                                                <h4>Manage Your Retirement</h4>
+                                                <ul>
+                                                    <li><a href="/pdf/forms/IP_Checklist.pdf">Retirement Checklist</a></li>
+                                                    <li><a href="/AdvisorService.htm">Advisor Service</a></li>
+                                                    <li><a href="/FRSPro_ComparePlan_Health.htm">Health Insurance Subsidy</a></li>
+                                                </ul>
+                                            </div>
+                                            <div>
+                                                <h4>Your Options</h4>
+                                                <ul>
+                                                    <li><a href="/pdf/forms/termination-kit.pdf">Termination Kit</a></li>
+                                                    <li><a href="/MakeYourMoneyLastaLifetime.htm">Lifetime Income</a></li>
+                                                    <li><a href="/Pro_Getting.htm">Getting Your Benefit</a></li>
+                                                </ul>
+                                            </div>
+                                            <div>
+                                                <h4>Enjoying Retirement</h4>
+                                                <ul>
+                                                    <li><a href="/MemInvestmentPlan.htm">Investment Plan Newsletters</a></li>
+                                                    <li><a href="/FRSPro_ComparePlan_Reemp.htm">Reemployment After Retirement</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-block">
+                                        <h3>Pension Plan</h3>
+                                        <div class="plan-cols">
+                                            <div>
+                                                <h4>Manage Your Retirement</h4>
+                                                <ul>
+                                                    <li><a href="https://frs.fl.gov/forms/ready_set_retire.pdf" target="_blank">Ready.Set.Retire</a></li>
+                                                    <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/members/deferred_retirement_option_program_Drop" target="_blank">DROP</a></li>
+                                                    <li><a href="/FRSPro_ComparePlan_Health.htm">Health Insurance Subsidy</a></li>
+                                                </ul>
+                                            </div>
+                                            <div>
+                                                <h4>Your Options</h4>
+                                                <ul>
+                                                    <li><a href="https://www.dms.myflorida.com/workforce_operations/retirement/retirees/retirement_payment_schedule" target="_blank">Payment Schedule</a></li>
+                                                    <li><a href="https://www.dms.myflorida.com/workforce_operations/retirement/retirees" target="_blank">Direct Deposit</a></li>
+                                                    <li><a href="/FRSPro_Pension_DropRoll.htm">DROP Rollover</a></li>
+                                                </ul>
+                                            </div>
+                                            <div>
+                                                <h4>Enjoying Retirement</h4>
+                                                <ul>
+                                                    <li><a href="https://frs.fl.gov/#/login" target="_blank">Retiree Online Services</a></li>
+                                                    <li><a href="https://www.dms.myflorida.com/workforce_operations/retirement/publications/retirement_newsletters" target="_blank">Retiree Newsletters</a></li>
+                                                    <li><a href="/FRSPro_ComparePlan_Reemp.htm">Reemployment After Retirement</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link employers-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon">
+                                    <img src="assets/images/icon-employers.svg" alt="" />
+                                </span>
+                                Employers
+                                <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" id="employers" role="region" aria-label="Employers submenu">
+                                <div class="container">
+                                    <div class="plan-cols">
+                                        <div>
+                                            <h4>Reference Materials</h4>
+                                            <ul>
+                                                <li><a href="/Employer_Handbook.htm">Employer Handbooks</a></li>
+                                                <li><a href="/pdf/forms/NewHireRoadMap.pdf">New Hire Roadmap</a></li>
+                                                <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/employers/contribution_rates" target="_blank">Contribution Rates</a></li>
+                                                <li><a href="/FRSPro_ComparePlan_Reemp.htm">Reemployment</a></li>
+                                                <li><a href="http://www.dms.myflorida.com/workforce_operations/retirement/employers/information_releases" target="_blank">Pension Plan Information Releases</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4>Tools &amp; Services</h4>
+                                            <ul>
+                                                <li><a href="https://www.frs.fl.gov/#/login" target="_blank">FRS Online for Employer Services</a></li>
+                                                <li><a href="/OrderMaterials.htm">Order Materials</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4>Resources</h4>
+                                            <ul>
+                                                <li><a href="/EmployerForms.htm">Employer Forms</a></li>
+                                                <li><a href="/Employer_Workshops.htm">Employer Workshops</a></li>
+                                                <li><a href="/Employer_Newsletter.htm">Employer Newsletters</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+        <!-- ── END DESKTOP MEGA NAV ── -->
+
+    </header>
+    <!-- ============================================================
+         END HEADER
+    ============================================================ -->
+
+
+    <!-- ============================================================
+         MAIN CONTENT
+    ============================================================ -->
+    <main class="page-main">
+
+        <!-- ── HERO PORTAL BANNER (Desktop) ── -->
+        <section class="portal-hero white-background drop-shadow-hero show-for-medium">
+            <div class="container">
+                <div class="portal-hero-inner">
+                    <div class="portal-title">
+                        <h1>
+                            <img src="assets/images/icon-portal-green.svg" alt="" class="portal-icon" />
+                            Member Portal
+                        </h1>
+                    </div>
+                    <div class="portal-actions">
+                        <a href="myfrs/application/advisor?param=test" class="btn btn-green portal-btn"
+                           title="Access the Advisor Service to review your financial position.">
+                            Advisor
+                        </a>
+                        <a href="myfrs/application/investment?param=test" class="btn btn-green portal-btn"
+                           title="Access your Investment Plan account balances, holdings, and request a payment.">
+                            Investment Plan
+                        </a>
+                        <a href="https://frs.fl.gov/" class="btn btn-green portal-btn"
+                           title="Access your Pension Plan account estimates and beneficiaries.">
+                            Pension Plan
+                        </a>
+                        <a href="myfrs/application/dC2DBChoice?param=test" class="btn btn-green portal-btn"
+                           title="Access the 2nd Choice Service to see if switching plans makes sense.">
+                            2nd Choice
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── HOME PAGE CONTENT (Desktop: carousel + login overlay) ── -->
+        <div class="home-content show-for-medium">
+
+            <!-- Login Overlay (Desktop) -->
+            <div class="login-overlay">
+                <div class="container">
+                    <div class="login-card">
+                        <form id="signUpForm" action="verification-method.html" method="post" name="LoginForm" autocomplete="off">
+                            <div class="form-field">
+                                <label for="username" class="sr-only">User ID</label>
+                                <input type="text"
+                                       id="username"
+                                       name="userName"
+                                       placeholder="User ID"
+                                       title="User ID"
+                                       class="form-input id-input"
+                                       autocomplete="username" />
+                            </div>
+                            <div class="form-field">
+                                <label for="password" class="sr-only">Password</label>
+                                <input type="password"
+                                       id="password"
+                                       name="password"
+                                       placeholder="Password"
+                                       title="Password"
+                                       class="form-input pass-input"
+                                       autocomplete="current-password" />
+                            </div>
+
+                            <!-- reCAPTCHA placeholder -->
+                            <div id="dskcapt" class="recaptcha-wrap"></div>
+
+                            <div class="login-btn-group">
+                                <button type="submit" class="btn btn-green submit-btn" id="myfrs_home_login_button">
+                                    Login
+                                </button>
+                                <a href="/register.htm" class="btn btn-green-outline register-btn">
+                                    Register
+                                </a>
+                            </div>
+                        </form>
+
+                        <div class="forgot-login">
+                            <a href="/ForgotPassword.htm" class="btn btn-green forgot-btn">Forgot Login?</a>
+                        </div>
+
+                        <!-- Login failure message (hidden by default) -->
+                        <div class="fail-msg" id="loginFailMsg" aria-live="polite" hidden>
+                            <i class="fa fa-user-xmark fa-3x" aria-hidden="true"></i>
+                            <h2>Login Failure</h2>
+                            <p></p>
+                            <a href="/ContactUs.htm">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel / Slideshow -->
+            <div class="home-carousel" aria-label="Home slideshow" role="region">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide slide-1 is-active" aria-hidden="false"></div>
+                    <div class="carousel-slide slide-2" aria-hidden="true"></div>
+                    <div class="carousel-slide slide-3" aria-hidden="true"></div>
+                </div>
+                <nav class="carousel-bullets" aria-label="Slideshow navigation">
+                    <button class="carousel-dot is-active" data-slide="0" aria-label="Slide 1" aria-current="true"></button>
+                    <button class="carousel-dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button class="carousel-dot" data-slide="2" aria-label="Slide 3"></button>
+                </nav>
+            </div>
+
+        </div>
+        <!-- ── END HOME CONTENT (Desktop) ── -->
+
+
+        <!-- ── MOBILE LOGIN BLOCK ── -->
+        <section class="mobile-login-block hide-for-medium" aria-label="Mobile Login">
+            <div class="container">
+                <div class="mobile-login-title">
+                    <img src="assets/images/icon-login.svg" alt="" />
+                    <h1>Login</h1>
+                </div>
+
+                <form id="signUpFormMobile" action="verification-method.html" method="post" name="LoginForm" autocomplete="off">
+                    <div class="form-field">
+                        <label for="usernamemobile" class="sr-only">User ID</label>
+                        <input type="text"
+                               id="usernamemobile"
+                               name="userName"
+                               placeholder="User ID"
+                               title="User ID"
+                               class="form-input id-input"
+                               autocomplete="username" />
+                    </div>
+                    <div class="form-field">
+                        <label for="passwordmobile" class="sr-only">Password</label>
+                        <input type="password"
+                               id="passwordmobile"
+                               name="password"
+                               placeholder="Password"
+                               title="Password"
+                               class="form-input pass-input"
+                               autocomplete="current-password" />
+                    </div>
+
+                    <!-- reCAPTCHA placeholder -->
+                    <div id="mobilecapt" class="recaptcha-wrap"></div>
+
+                    <button type="submit" class="btn btn-green full-width" id="myfrs_login_mobile">
+                        Login
+                    </button>
+                </form>
+
+                <a href="/register.htm" class="btn btn-green-outline full-width mt-sm">Register</a>
+                <a href="/ForgotPassword.htm" class="btn btn-green-outline full-width mt-sm">Need Help?</a>
+
+                <!-- Mobile Login failure message (hidden by default) -->
+                <div class="fail-msg" id="loginFailMsgMobile" aria-live="polite" hidden>
+                    <i class="fa fa-user-xmark fa-3x" aria-hidden="true"></i>
+                    <h2>Login Failure</h2>
+                    <p></p>
+                    <a href="/ContactUs.htm">Contact Us</a>
+                </div>
+            </div>
+        </section>
+        <!-- ── END MOBILE LOGIN ── -->
+
+    </main>
+    <!-- ============================================================
+         END MAIN CONTENT
+    ============================================================ -->
+
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col footer-col--logo">
+                    <a href="/" title="Link to MyFRS Home">
+                        <img src="assets/images/logo.png" alt="MyFRS Home" class="footer-logo" />
+                    </a>
+                </div>
+
+                <div class="footer-col">
+                    <h3>About FRS</h3>
+                    <ul>
+                        <li><a href="/sponsor.htm">The Plan Sponsor</a></li>
+                        <li><a href="https://frs.fl.gov/" target="_blank">FRS Online (Pension Plan)</a></li>
+                        <li><a href="/RS_Public_Records.htm">Records Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Tools &amp; Resources</h3>
+                    <ul>
+                        <li><a href="/calculators/index.html">Calculators</a></li>
+                        <li><a href="/PlanInformation.htm">Plan Information</a></li>
+                        <li><a href="/Workshop.htm">Workshops</a></li>
+                        <li><a href="/Resources.htm">More Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Need Help?</h3>
+                    <ul>
+                        <li><a href="/RequestPinNumber.htm">Request PIN</a></li>
+                        <li><a href="/ContactUs.htm">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-col--legal">
+                    <ul>
+                        <li><a href="/Faqs.htm">FAQs</a></li>
+                        <li><a href="/Privacy.htm">Privacy, Security &amp; Terms of Use</a></li>
+                        <li class="copyright">&copy; 2002&ndash;2026 MyFRS Financial Guidance Program</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- ============================================================
+         END FOOTER
+    ============================================================ -->
+
+    <!-- External JavaScript -->
+     <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

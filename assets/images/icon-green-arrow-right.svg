@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31" height="31" viewBox="0 0 31 31">
+  <g id="Group_116" data-name="Group 116" transform="translate(-16.533 0.305)">
+    <g id="Group_217" data-name="Group 217">
+      <circle id="Ellipse_206" data-name="Ellipse 206" cx="11.5" cy="11.5" r="11.5" transform="translate(20.533 3.695)" fill="#fff"/>
+      <g id="Layer_2" data-name="Layer 2" transform="translate(47.539 30.702) rotate(180)">
+        <g id="arrow-circle-left" transform="translate(0)">
+          <rect id="Rectangle_1213" data-name="Rectangle 1213" width="31" height="31" transform="translate(31.006 0.007) rotate(90)" fill="#eb6e30" opacity="0"/>
+          <path id="Path_16" data-name="Path 16" d="M25.672,12.836A12.836,12.836,0,1,0,12.836,25.672,12.836,12.836,0,0,0,25.672,12.836ZM10.448,17.572,6.777,13.722a.629.629,0,0,1-.128-.193.693.693,0,0,1-.128-.205,1.207,1.207,0,0,1,0-.976,1.284,1.284,0,0,1,.27-.424l3.851-3.851A1.289,1.289,0,0,1,12.464,9.9l-1.669,1.656H17.97a1.284,1.284,0,0,1,0,2.567H10.705l1.6,1.682a1.285,1.285,0,1,1-1.861,1.771Z" transform="translate(2.406 2.768)" fill="#77b821"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

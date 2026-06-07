@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyFRS</title>
+    <meta name="title" content="MyFRS Email Verification" />
+    <meta name="author" content="myFRS" />
+    <meta name="description" content="Enter the 6-digit verification code sent to your email to confirm your MyFRS login session." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+         HEADER
+    ============================================================ -->
+    <header class="site-header">
+
+        <!-- MOBILE HEADER -->
+        <div class="mobile-header hide-for-medium">
+            <button class="hamburger-btn" id="mobileMenuToggle" aria-label="Open mobile menu" aria-expanded="false">
+                <i class="fa fa-bars"></i>
+            </button>
+            <div class="mobile-logo-bar">
+                <a href="index.html" title="Link to MyFRS Home">
+                    <img src="assets/images/logo.png" alt="MyFRS Home" class="site-logo" />
+                </a>
+                <a href="/search.htm" class="mobile-search-icon" aria-label="Search">
+                    <i class="fa-regular fa-magnifying-glass"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- MOBILE SLIDE-DOWN MENU -->
+        <nav class="mobile-nav hide-for-medium" id="mobileMenu" aria-hidden="true">
+            <ul class="mobile-utility-links">
+                <li><a href="/Resources_Forms.htm">Forms</a></li>
+                <li><a href="/Resources_Publication.htm">Publications</a></li>
+                <li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li>
+                <li><a href="/FRSProgram.htm">FRS Programs</a></li>
+                <li><a href="/Resources.htm">Resources</a></li>
+                <li><a href="/ContactUs.htm">Contact</a></li>
+            </ul>
+            <ul class="mobile-accordion">
+                <li class="accordion-item">
+                    <button class="accordion-trigger new-hire-trigger" aria-expanded="false">
+                        <span class="acc-icon"><img src="assets/images/icon-new-hire.svg" alt="" /></span>
+                        New Hires <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group acc-cta">
+                            <h4>Need to Register?</h4>
+                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                            <h4>Already Registered?</h4>
+                            <a href="index.html" class="btn btn-green">Login</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="accordion-item">
+                    <button class="accordion-trigger members-trigger" aria-expanded="false">
+                        <span class="acc-icon"><img src="assets/images/icon-members.svg" alt="" /></span>
+                        Members <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group acc-cta">
+                            <h4>Need to Register?</h4>
+                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                            <h4>Already Registered?</h4>
+                            <a href="index.html" class="btn btn-green">Login</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="accordion-item">
+                    <button class="accordion-trigger retirees-trigger" aria-expanded="false">
+                        <span class="acc-icon"><img src="assets/images/icon-retirees.svg" alt="" /></span>
+                        Retirees <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4>Manage Your Retirement</h4>
+                            <ul><li><a href="/AdvisorService.htm">Advisor Service</a></li></ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="accordion-item">
+                    <button class="accordion-trigger employers-trigger" aria-expanded="false">
+                        <span class="acc-icon"><img src="assets/images/icon-employers.svg" alt="" /></span>
+                        Employers <i class="fa fa-chevron-down acc-chevron"></i>
+                    </button>
+                    <div class="accordion-panel" hidden>
+                        <div class="acc-group">
+                            <h4>Reference Materials</h4>
+                            <ul><li><a href="/Employer_Handbook.htm">Employer Handbooks</a></li></ul>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- DESKTOP UTILITY NAV -->
+        <div class="utility-nav show-for-medium">
+            <div class="container">
+                <div class="utility-nav-inner">
+                    <div class="utility-logo">
+                        <a href="index.html" title="Link to MyFRS Home">
+                            <img src="assets/images/logo.png" alt="MyFRS Home" class="site-logo" />
+                        </a>
+                    </div>
+                    <nav class="utility-links" aria-label="Utility navigation">
+                        <ul>
+                            <li><a href="/Resources_Forms.htm">Forms</a></li>
+                            <li><a href="/Resources_Publication.htm">Publications</a></li>
+                            <li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li>
+                            <li><a href="/FRSProgram.htm">FRS Programs</a></li>
+                            <li><a href="/Resources.htm">Resources</a></li>
+                            <li><a href="/ContactUs.htm">Contact</a></li>
+                            <li class="header-auth">
+                                <a href="index.html" class="btn btn-green-outline signIn">Login / Register</a>
+                            </li>
+                            <li class="search-item">
+                                <a href="/search.htm" class="search-link">
+                                    <i class="fa-regular fa-magnifying-glass"></i> Search
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- DESKTOP MEGA NAV -->
+        <nav class="mega-nav show-for-medium" aria-label="Main navigation">
+            <div class="container">
+                <div class="mega-nav-inner">
+                    <div class="how-can-we-help">
+                        <h3>How can we help?
+                            <span class="green-arrow"><img src="assets/images/icon-green-arrow-right.svg" alt="" /></span>
+                        </h3>
+                        <select id="i-would-like-to" name="i-would-like-to" aria-label="I Would Like To Do One of the Following">
+                            <option value="" disabled selected>I would like to...</option>
+                            <option value="/sign-in.htm">Log In</option>
+                            <option value="/register.htm">Register</option>
+                            <option value="/AdvisorService.htm">Speak with an Advisor</option>
+                            <option value="/InvestmentFundTabs.htm">View Investment Funds</option>
+                            <option value="/ContactUs.htm">Contact MyFRS</option>
+                            <option value="/Resources_Forms.htm">Find a Form</option>
+                            <option value="/ForgotPassword.htm">Recover my Login</option>
+                        </select>
+                    </div>
+                    <ul class="mega-nav-list">
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link new-hire-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon"><img src="assets/images/icon-new-hire.svg" alt="" /></span>
+                                New Hires <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" role="region" aria-label="New Hires submenu">
+                                <div class="container">
+                                    <div class="dropdown-grid">
+                                        <div class="dropdown-col col-wide">
+                                            <div class="plan-cols">
+                                                <div>
+                                                    <h4>Getting Started</h4>
+                                                    <ul><li><a href="/pdf/forms/OrientationBrochure.pdf" target="_blank">Orientation Brochure</a></li></ul>
+                                                </div>
+                                                <div>
+                                                    <h4>Selecting your Plan</h4>
+                                                    <ul><li><a href="https://choosemyfrsplan.com/" target="_blank">ChooseMyFRSPlan.com</a></li></ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-col dropdown-sidebar">
+                                            <h4>Need to Register?</h4>
+                                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                                            <h4>Already Registered?</h4>
+                                            <a href="index.html" class="btn btn-green-outline">Login</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link members-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon"><img src="assets/images/icon-members.svg" alt="" /></span>
+                                Members <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" role="region" aria-label="Members submenu">
+                                <div class="container">
+                                    <div class="dropdown-grid">
+                                        <div class="dropdown-col col-wide">
+                                            <div class="plan-cols">
+                                                <div>
+                                                    <h3>Investment Plan</h3>
+                                                    <ul><li><a href="/InvestmentFundTabs.htm">Investment Funds</a></li></ul>
+                                                </div>
+                                                <div>
+                                                    <h3>Pension Plan</h3>
+                                                    <ul><li><a href="https://frs.fl.gov/forms/member_handbook.pdf" target="_blank">Member Handbook</a></li></ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="dropdown-col dropdown-sidebar">
+                                            <h4>Need to Register?</h4>
+                                            <a href="/register.htm" class="btn btn-green">Register Now</a>
+                                            <h4>Already Registered?</h4>
+                                            <a href="index.html" class="btn btn-green-outline">Login</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link retirees-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon"><img src="assets/images/icon-retirees.svg" alt="" /></span>
+                                Retirees <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" role="region" aria-label="Retirees submenu">
+                                <div class="container">
+                                    <div class="plan-cols">
+                                        <div>
+                                            <h4>Manage Your Retirement</h4>
+                                            <ul><li><a href="/AdvisorService.htm">Advisor Service</a></li></ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="mega-nav-item has-dropdown">
+                            <a href="#" class="mega-nav-link employers-link" aria-haspopup="true" aria-expanded="false">
+                                <span class="nav-icon"><img src="assets/images/icon-employers.svg" alt="" /></span>
+                                Employers <i class="fa fa-chevron-down nav-chevron"></i>
+                            </a>
+                            <div class="dropdown-panel" role="region" aria-label="Employers submenu">
+                                <div class="container">
+                                    <div class="plan-cols">
+                                        <div>
+                                            <h4>Reference Materials</h4>
+                                            <ul><li><a href="/Employer_Handbook.htm">Employer Handbooks</a></li></ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <!-- ============================================================
+         MAIN CONTENT – OTP CODE ENTRY
+    ============================================================ -->
+    <main class="page-main verification-page-main">
+        <div class="container">
+
+            <div class="verification-card">
+
+                <div class="verification-card-header">
+                    <img src="assets/images/icon-portal-green.svg" alt="" class="page-icon" />
+                    <h1>Check Your Email</h1>
+                </div>
+
+                <!-- Channel badge -->
+                <div class="otp-channel-badge">
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                    Email Verification
+                </div>
+
+                <p class="verification-subtitle">A 6-digit verification code has been sent to your registered email address. Please enter the code below to confirm your login session.</p>
+
+                <!-- Error message -->
+                <div class="otp-error-msg" id="otpErrorMsg" hidden>
+                    <i class="fa fa-circle-exclamation" aria-hidden="true"></i>
+                    Please enter the complete 6-digit verification code.
+                </div>
+
+                <!-- Success message -->
+                <div class="otp-success-msg" id="otpSuccessMsg" hidden>
+                    <i class="fa fa-circle-check" aria-hidden="true"></i>
+                    Identity verified successfully. Redirecting you now&hellip;
+                </div>
+
+                <form id="otpVerifyForm" novalidate>
+
+                    <!-- 6 separate digit inputs -->
+                    <div class="otp-code-group" role="group" aria-label="Enter 6-digit verification code">
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 1" autocomplete="one-time-code" />
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 2" />
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 3" />
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 4" />
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 5" />
+                        <input class="otp-digit" type="number" inputmode="numeric" pattern="[0-9]*" maxlength="1" min="0" max="9" aria-label="Digit 6" />
+                    </div>
+
+                    <!-- Resend row -->
+                    <div class="resend-row">
+                        <span>Didn't receive the email?</span>
+                        <button type="button" class="resend-btn" id="resendCodeBtn">Resend code</button>
+                        <span class="resend-timer" id="resendTimer" hidden></span>
+                    </div>
+
+                    <div class="verify-btn-group">
+                        <button type="submit" class="btn btn-green">
+                            Verify &amp; Continue
+                        </button>
+                    </div>
+
+                </form>
+
+                <div class="back-link-row">
+                    <a href="verification-method.html" class="back-link">
+                        <i class="fa fa-arrow-left" aria-hidden="true"></i>
+                        Change verification method
+                    </a>
+                </div>
+
+                <div class="security-notice">
+                    <i class="fa fa-shield-halved" aria-hidden="true"></i>
+                    <span>For your protection, this code expires in 10 minutes. Do not share this code with anyone. MyFRS will never ask for your code by phone or email.</span>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================ -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col footer-col--logo">
+                    <a href="index.html" title="Link to MyFRS Home">
+                        <img src="assets/images/logo.png" alt="MyFRS Home" class="footer-logo" />
+                    </a>
+                </div>
+
+                <div class="footer-col">
+                    <h3>About FRS</h3>
+                    <ul>
+                        <li><a href="/sponsor.htm">The Plan Sponsor</a></li>
+                        <li><a href="https://frs.fl.gov/" target="_blank">FRS Online (Pension Plan)</a></li>
+                        <li><a href="/RS_Public_Records.htm">Records Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Tools &amp; Resources</h3>
+                    <ul>
+                        <li><a href="/calculators/index.html">Calculators</a></li>
+                        <li><a href="/PlanInformation.htm">Plan Information</a></li>
+                        <li><a href="/Workshop.htm">Workshops</a></li>
+                        <li><a href="/Resources.htm">More Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Need Help?</h3>
+                    <ul>
+                        <li><a href="/RequestPinNumber.htm">Request PIN</a></li>
+                        <li><a href="/ContactUs.htm">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-col--legal">
+                    <ul>
+                        <li><a href="/Faqs.htm">FAQs</a></li>
+                        <li><a href="/Privacy.htm">Privacy, Security &amp; Terms of Use</a></li>
+                        <li class="copyright">&copy; 2002&ndash;2026 MyFRS Financial Guidance Program</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
